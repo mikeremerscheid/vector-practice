@@ -7,6 +7,6 @@ int main() {
     primes.push_back(39);
     primes.insert(primes.begin() + 3, 33);
     for (int i: primes) {
-        std::cout << i << ", ";
+        std::cout << i << std::endl;
     }
 }
